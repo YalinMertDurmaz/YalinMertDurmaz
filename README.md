@@ -1,5 +1,6 @@
 <h2 align="left">Hi 👋, I'm Yalın Mert Durmaz</h2>
-<h4 align="left">Hello! I am Yalın Mert Durmaz, a 4th-year student in the Electrical and Electronics Engineering department at Süleyman Demirel University. I have a special interest in areas such as artificial intelligence, software, and cloud technologies, and I continue to develop myself through various projects and applications. During my internship at Aegeansoft, I gained valuable experience in full stack development, further enhancing my technical and professional skills. I am now working as a permanent JR. Fiori Consultant in the Fiori department at Aegeansoft.</h4>
+<h4 align="left">I am an Electrical-Electronics Engineer focused on continuous learning and rapidly adapting to new technologies. I combine the technical foundation I built during my academic education with the teamwork, analytical thinking, and systematic problem-solving skills I have acquired in my professional career. I prioritize analyzing processes from an engineering perspective, developing feasible solutions to technical problems, and concluding the tasks I take responsibility for with discipline. With the flexibility provided by my Turkish and Bulgarian citizenships, I am ready to take an active role in projects that require technical expertise and responsibility.
+</h4>
 
 
 
