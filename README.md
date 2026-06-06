@@ -13,7 +13,7 @@ Currently building a hybrid technical profile between IT support, digital operat
 </p>
 
 <p align="left">
-📫 How to reach me: <strong>yalinmert35@gmail.com</strong>
+📫 Contact: Please reach me via LinkedIn.
 </p>
 
 <h3 align="left">Connect with me</h3>
