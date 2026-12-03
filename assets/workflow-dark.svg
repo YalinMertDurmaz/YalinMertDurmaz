@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 540" width="440" height="540" role="img" aria-labelledby="t d">
+<title id="t">How I build</title>
+<desc id="d">Workflow: Plan with written invariants, then Implement, then Independent audit. If the audit has findings: Fix plus regression test, then re-audit, at most two rounds. When clean: Gate plus second-tool review, then Merge.</desc>
+<style>.tr{fill:none;stroke:#4a5767;stroke-width:2.5;stroke-linejoin:round}
+.p{fill:none;stroke:#3fb950;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:8 2000;stroke-dashoffset:11;animation-duration:10.76s;animation-timing-function:linear;animation-iteration-count:infinite}
+.box{fill:#0d1117;stroke:#3d4b5c;stroke-width:2;animation-duration:10.76s;animation-timing-function:linear;animation-iteration-count:infinite}
+.pin{fill:#3d4b5c}
+.t{fill:#e6edf3;font:600 16px ui-monospace,'SF Mono',SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.s{fill:#9198a1;font:400 13px ui-monospace,'SF Mono',SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.l{fill:#7d8896;font:400 12px ui-monospace,'SF Mono',SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+#s1 .p{animation-name:s1}@keyframes s1{0%,3.72%{stroke-dashoffset:11}7.9%,100%{stroke-dashoffset:-39}}
+#s2 .p{animation-name:s2}@keyframes s2{0%,11.62%{stroke-dashoffset:11}15.8%,100%{stroke-dashoffset:-39}}
+#s3 .p{animation-name:s3}@keyframes s3{0%,19.52%{stroke-dashoffset:11}38.83%,100%{stroke-dashoffset:-169.2}}
+#s4 .p{animation-name:s4}@keyframes s4{0%,42.54%{stroke-dashoffset:11}59.06%,100%{stroke-dashoffset:-145.2}}
+#s5 .p{animation-name:s5}@keyframes s5{0%,62.78%{stroke-dashoffset:11}79.05%,100%{stroke-dashoffset:-143}}
+#s6 .p{animation-name:s6}@keyframes s6{0%,82.76%{stroke-dashoffset:11}86.95%,100%{stroke-dashoffset:-39}}
+#n-plan .box{animation-name:f-plan}@keyframes f-plan{0%{stroke:#3d4b5c}3.71%{stroke:#3d4b5c}3.72%{stroke:#56d364}11.15%{stroke:#3d4b5c}100%{stroke:#3d4b5c}}
+#n-impl .box{animation-name:f-impl}@keyframes f-impl{0%{stroke:#3d4b5c}7.89%{stroke:#3d4b5c}7.9%{stroke:#56d364}15.33%{stroke:#3d4b5c}100%{stroke:#3d4b5c}}
+#n-audit .box{animation-name:f-audit}@keyframes f-audit{0%{stroke:#3d4b5c}15.79%{stroke:#3d4b5c}15.8%{stroke:#56d364}23.23%{stroke:#3d4b5c}59.05%{stroke:#3d4b5c}59.06%{stroke:#56d364}66.5%{stroke:#3d4b5c}100%{stroke:#3d4b5c}}
+#n-fix .box{animation-name:f-fix}@keyframes f-fix{0%{stroke:#3d4b5c}38.82%{stroke:#3d4b5c}38.83%{stroke:#56d364}46.26%{stroke:#3d4b5c}100%{stroke:#3d4b5c}}
+#n-gate .box{animation-name:f-gate}@keyframes f-gate{0%{stroke:#3d4b5c}79.04%{stroke:#3d4b5c}79.05%{stroke:#56d364}86.48%{stroke:#3d4b5c}100%{stroke:#3d4b5c}}
+#n-merge .box{animation-name:f-merge}@keyframes f-merge{0%{stroke:#3d4b5c}86.94%{stroke:#3d4b5c}86.95%{stroke:#56d364}94.38%{stroke:#3d4b5c}100%{stroke:#3d4b5c}}
+@media (prefers-reduced-motion:reduce){.p,.box{animation:none}}</style>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#212a35"/></pattern>
+<marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a5767"/></marker>
+<clipPath id="clip"><rect width="440" height="540" rx="12"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect width="440" height="540" fill="#151b23"/>
+<rect width="440" height="540" fill="url(#g)"/>
+<g id="s1"><path class="tr" d="M134,76 L134,112" marker-end="url(#ah)"/><rect class="pin" x="130" y="76" width="8" height="5" rx="1"/><path class="p" d="M134,76 L134,112"/></g>
+<g id="s2"><path class="tr" d="M134,160 L134,196" marker-end="url(#ah)"/><rect class="pin" x="130" y="160" width="8" height="5" rx="1"/><path class="p" d="M134,160 L134,196"/></g>
+<g id="s3"><path class="tr" d="M244,212 L336,212 L351,227 L351,280" marker-end="url(#ah)"/><rect class="pin" x="244" y="208" width="5" height="8" rx="1"/><path class="p" d="M244,212 L336,212 L351,227 L351,280"/></g>
+<g id="s4"><path class="tr" d="M274,320 L214,320 L199,305 L199,244" marker-end="url(#ah)"/><rect class="pin" x="269" y="316" width="5" height="8" rx="1"/><path class="p" d="M274,320 L214,320 L199,305 L199,244"/></g>
+<g id="s5"><path class="tr" d="M134,244 L134,384" marker-end="url(#ah)"/><rect class="pin" x="130" y="244" width="8" height="5" rx="1"/><path class="p" d="M134,244 L134,384"/></g>
+<g id="s6"><path class="tr" d="M134,440 L134,476" marker-end="url(#ah)"/><rect class="pin" x="130" y="440" width="8" height="5" rx="1"/><path class="p" d="M134,440 L134,476"/></g>
+<g id="n-plan"><rect class="box" x="24" y="20" width="220" height="56" rx="6"/><text class="t" x="134" y="44" text-anchor="middle">Plan</text><text class="s" x="134" y="63" text-anchor="middle">written invariants</text></g>
+<g id="n-impl"><rect class="box" x="24" y="112" width="220" height="48" rx="6"/><text class="t" x="134" y="141.5" text-anchor="middle">Implement</text></g>
+<g id="n-audit"><rect class="box" x="24" y="196" width="220" height="48" rx="6"/><text class="t" x="134" y="225.5" text-anchor="middle">Independent audit</text></g>
+<g id="n-fix"><rect class="box" x="274" y="280" width="154" height="56" rx="6"/><text class="t" x="351" y="304" text-anchor="middle">Fix</text><text class="s" x="351" y="323" text-anchor="middle">+ regression test</text></g>
+<g id="n-gate"><rect class="box" x="24" y="384" width="220" height="56" rx="6"/><text class="t" x="134" y="408" text-anchor="middle">Gate</text><text class="s" x="134" y="427" text-anchor="middle">+ second-tool review</text></g>
+<g id="n-merge"><rect class="box" x="74" y="476" width="120" height="40" rx="20"/><text class="t" x="134" y="501.5" text-anchor="middle">Merge</text></g>
+<text class="l" x="252" y="204">findings</text><text class="l" x="142" y="318">clean</text><text class="l" x="351" y="356" text-anchor="middle">re-audit</text><text class="l" x="351" y="371" text-anchor="middle">max 2 rounds</text>
+</g>
+<rect x="1" y="1" width="438" height="538" rx="12" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>

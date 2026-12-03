@@ -54,7 +54,7 @@ animation:flow var(--t) linear var(--d) infinite}
 <text class="title" x="112" y="218" textLength="560" lengthAdjust="spacingAndGlyphs"><tspan class="pr">›</tspan> EE engineer · secure software · IT operations</text>
 <rect class="cur" x="680" y="202" width="11" height="20"/>
 <text class="silk" x="16" y="248">İZMİR · TR</text>
-<text class="silk" x="784" y="248" text-anchor="end">TR · DE · EN</text>
+<text class="silk" x="784" y="248" text-anchor="end">TR · EN</text>
 </g>
 <rect x="1" y="1" width="798" height="258" rx="12" fill="none" stroke="#d1d9e0" stroke-width="2"/>
 </svg>

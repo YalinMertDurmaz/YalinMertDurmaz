@@ -15,13 +15,15 @@ based-in  İzmir, Türkiye
 works     remote, for a Germany-based
           occupational-safety
           engineering group
-speaks    Turkish · German · English
+speaks    Turkish · English
+          German (learning)
 contact   via LinkedIn (link below)
 
 $ cat ~/now
 Building a security-first
 customer document portal
-IT operations · internal tooling · automation
+IT operations ·
+internal tooling · automation
 ```
 
 ### Selected work
@@ -31,15 +33,13 @@ IT operations · internal tooling · automation
 
 ### How I build
 
-```mermaid
-flowchart LR
-    P["Planner<br/>written invariants"] --> I["Implementer"]
-    I --> A{"Independent<br/>auditor"}
-    A -- findings --> F["Fix +<br/>regression test"]
-    F -- re-audit --> A
-    A -- clean --> G["Compliance gate<br/>+ second-tool review"]
-    G --> M(["Merge"])
-```
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/workflow-light.svg">
+  <img alt="Workflow: Plan (written invariants) → Implement → Independent audit → if findings: Fix + regression test, then re-audit (max 2 rounds) → Gate + second-tool review → Merge" src="assets/workflow-light.svg" width="440">
+</picture>
+</div>
 
 Quality through independent verification: the agent that writes a change never approves it. At most two audit rounds per change.
 
@@ -52,7 +52,7 @@ Quality through independent verification: the agent that writes a change never a
 | **Infrastructure & Ops** | Docker · Caddy · GitHub Actions · Git / GitHub · Microsoft 365 · Exchange · Intune · SAP Fiori · process automation · internal documentation |
 | **Security practices** | Tenant isolation · immutable audit log · privacy-by-design ingest |
 | **AI workflow** | AI-assisted engineering with independent verification (process above) |
-| **Languages** | Code: Python · SQL · JavaScript · ABAP · MATLAB · HTML / CSS — Spoken: Turkish · German · English |
+| **Languages** | Code: Python · SQL · JavaScript · ABAP · MATLAB · HTML / CSS — Spoken: Turkish · English · German (learning) |
 
 ### Principles
 
@@ -65,7 +65,7 @@ Quality through independent verification: the agent that writes a change never a
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yal%C4%B1n-mert-durmaz-0535a4221"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Yal%C4%B1n%20Mert%20Durmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/yalinmertdurmaz"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Yal%C4%B1n%20Mert%20Durmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://kaggle.com/yalnmertdurmaz"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-yalnmertdurmaz-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
 </p>
 <p align="center"><sub>Contact: please reach me via LinkedIn.</sub></p>
