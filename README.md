@@ -4,6 +4,11 @@
   <img alt="Yalın Mert Durmaz — EE engineer · secure software · IT operations" src="assets/banner-light.svg" width="100%">
 </picture>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/yalinmertdurmaz"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Yal%C4%B1n%20Mert%20Durmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://kaggle.com/yalnmertdurmaz"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-yalnmertdurmaz-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
+</p>
+
 ```console
 $ whoami
 Yalın Mert Durmaz
@@ -17,7 +22,7 @@ works     remote, for a Germany-based
           engineering group
 speaks    Turkish · English
           German (learning)
-contact   via LinkedIn (link below)
+contact   via LinkedIn (link above)
 
 $ cat ~/now
 Building a security-first
@@ -64,8 +69,4 @@ Quality through independent verification: the agent that writes a change never a
 
 ---
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yalinmertdurmaz"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Yal%C4%B1n%20Mert%20Durmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://kaggle.com/yalnmertdurmaz"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-yalnmertdurmaz-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
-</p>
 <p align="center"><sub>Contact: please reach me via LinkedIn.</sub></p>
