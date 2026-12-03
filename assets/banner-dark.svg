@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="800" height="260" role="img" aria-labelledby="t d">
+<title id="t">Yalın Mert Durmaz</title>
+<desc id="d">Circuit board traces carrying light pulses into a chip labelled with the name Yalın Mert Durmaz. Electrical and electronics engineer building secure software and IT operations.</desc>
+<style>.tr{fill:none;stroke:#2b3644;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.p{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:8 200;stroke-dashoffset:8;
+animation:flow var(--t) linear var(--d) infinite}
+.a .p{stroke:#3fb950}.b .p{stroke:#58a6ff}
+.pin,.dead{fill:#3d4b5c}
+.pin{animation:hot var(--t) linear var(--d) infinite}
+.via{fill:#151b23;stroke:#3d4b5c;stroke-width:2}
+.pad{fill:#3d4b5c}.body{fill:#2b3644}
+.silk{fill:#4a5767;font:600 10px ui-monospace,'SF Mono',SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;letter-spacing:.06em}
+.name{fill:#e6edf3;font:700 46px ui-monospace,'SF Mono',SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.title{fill:#9198a1;font:400 20px ui-monospace,'SF Mono',SFMono-Regular,'Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.pr{fill:#3fb950}
+.chip{animation:power 1.6s ease-out .2s both}
+.cur{fill:#3fb950;animation:blink 1.1s step-end infinite}
+@keyframes flow{0%{stroke-dashoffset:8}60%,100%{stroke-dashoffset:-100}}
+@keyframes hot{0%,50%{fill:#3d4b5c}57%{fill:#56d364}75%,100%{fill:#3d4b5c}}
+@keyframes power{0%,25%{stroke:#56d364}100%{stroke:#3d4b5c}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.p,.pin,.chip,.cur{animation:none}.p{stroke-dashoffset:8}}</style>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#212a35"/></pattern>
+<clipPath id="clip"><rect x="0" y="0" width="800" height="260" rx="12"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect width="800" height="260" fill="#151b23"/>
+<rect width="800" height="260" fill="url(#g)"/>
+<g class="a" style="--t:3.4s;--d:-0.2s"><path class="tr" d="M0,28 H70 L107,65 H140"/><path class="p" pathLength="100" d="M0,28 H70 L107,65 H140"/><rect class="pin" x="131" y="62" width="9" height="6" rx="1"/></g>
+<g class="a" style="--t:4.1s;--d:-2.1s"><path class="tr" d="M0,100 H80 L95,85 H140"/><path class="p" pathLength="100" d="M0,100 H80 L95,85 H140"/><rect class="pin" x="131" y="82" width="9" height="6" rx="1"/></g>
+<g class="b" style="--t:3.7s;--d:-1s"><path class="tr" d="M0,126 H96 L117,105 H140"/><path class="p" pathLength="100" d="M0,126 H96 L117,105 H140"/><rect class="pin" x="131" y="102" width="9" height="6" rx="1"/></g>
+<g class="a" style="--t:4.4s;--d:-3s"><path class="tr" d="M0,170 H50 L95,125 H140"/><path class="p" pathLength="100" d="M0,170 H50 L95,125 H140"/><rect class="pin" x="131" y="122" width="9" height="6" rx="1"/></g>
+<g class="b" style="--t:3.9s;--d:-0.7s"><path class="tr" d="M0,200 H120 L165,155 V150"/><path class="p" pathLength="100" d="M0,200 H120 L165,155 V150"/><rect class="pin" x="162" y="150" width="6" height="9" rx="1"/></g>
+<g class="a" style="--t:3.6s;--d:-1.6s"><path class="tr" d="M210,0 L250,40"/><path class="p" pathLength="100" d="M210,0 L250,40"/><rect class="pin" x="247" y="31" width="6" height="9" rx="1"/></g>
+<g class="b" style="--t:4.6s;--d:-0.4s"><path class="tr" d="M310,0 V40"/><path class="p" pathLength="100" d="M310,0 V40"/><rect class="pin" x="307" y="31" width="6" height="9" rx="1"/></g>
+<g class="a" style="--t:3.3s;--d:-2.6s"><path class="tr" d="M340,0 V8 L370,38 V40"/><path class="p" pathLength="100" d="M340,0 V8 L370,38 V40"/><rect class="pin" x="367" y="31" width="6" height="9" rx="1"/></g>
+<g class="a" style="--t:4s;--d:-1.2s"><path class="tr" d="M460,0 V8 L430,38 V40"/><path class="p" pathLength="100" d="M460,0 V8 L430,38 V40"/><rect class="pin" x="427" y="31" width="6" height="9" rx="1"/></g>
+<g class="b" style="--t:3.5s;--d:-3.3s"><path class="tr" d="M490,0 V40"/><path class="p" pathLength="100" d="M490,0 V40"/><rect class="pin" x="487" y="31" width="6" height="9" rx="1"/></g>
+<g class="a" style="--t:4.3s;--d:-0.9s"><path class="tr" d="M590,0 L550,40"/><path class="p" pathLength="100" d="M590,0 L550,40"/><rect class="pin" x="547" y="31" width="6" height="9" rx="1"/></g>
+<g class="a" style="--t:3.8s;--d:-2.4s"><path class="tr" d="M800,28 H730 L693,65 H660"/><path class="p" pathLength="100" d="M800,28 H730 L693,65 H660"/><rect class="pin" x="660" y="62" width="9" height="6" rx="1"/></g>
+<g class="b" style="--t:3.2s;--d:-0.5s"><path class="tr" d="M800,100 H720 L705,85 H660"/><path class="p" pathLength="100" d="M800,100 H720 L705,85 H660"/><rect class="pin" x="660" y="82" width="9" height="6" rx="1"/></g>
+<g class="a" style="--t:4.5s;--d:-1.8s"><path class="tr" d="M800,126 H704 L683,105 H660"/><path class="p" pathLength="100" d="M800,126 H704 L683,105 H660"/><rect class="pin" x="660" y="102" width="9" height="6" rx="1"/></g>
+<g class="a" style="--t:3.6s;--d:-2.9s"><path class="tr" d="M800,170 H750 L705,125 H660"/><path class="p" pathLength="100" d="M800,170 H750 L705,125 H660"/><rect class="pin" x="660" y="122" width="9" height="6" rx="1"/></g>
+<g class="b" style="--t:4.2s;--d:-1.4s"><path class="tr" d="M800,200 H680 L635,155 V150"/><path class="p" pathLength="100" d="M800,200 H680 L635,155 V150"/><rect class="pin" x="632" y="150" width="6" height="9" rx="1"/></g>
+<rect class="dead" x="131" y="142" width="9" height="6" rx="1"/><rect class="dead" x="660" y="142" width="9" height="6" rx="1"/><rect class="dead" x="197" y="150" width="6" height="9" rx="1"/><rect class="dead" x="597" y="150" width="6" height="9" rx="1"/>
+<circle class="via" cx="70" cy="28" r="4"/><circle class="via" cx="80" cy="100" r="4"/><circle class="via" cx="50" cy="170" r="4"/><circle class="via" cx="120" cy="200" r="4"/><circle class="via" cx="730" cy="28" r="4"/><circle class="via" cx="720" cy="100" r="4"/><circle class="via" cx="750" cy="170" r="4"/><circle class="via" cx="680" cy="200" r="4"/><circle class="via" cx="340" cy="8" r="4"/><circle class="via" cx="460" cy="8" r="4"/>
+<rect class="pad" x="26" y="58" width="7" height="10" rx="1"/><rect class="body" x="33" y="59" width="10" height="8"/><rect class="pad" x="43" y="58" width="7" height="10" rx="1"/><text class="silk" x="26" y="82">C1</text>
+<rect class="pad" x="750" y="58" width="7" height="10" rx="1"/><rect class="body" x="757" y="59" width="10" height="8"/><rect class="pad" x="767" y="58" width="7" height="10" rx="1"/><text class="silk" x="750" y="82">C2</text>
+<rect class="pad" x="26" y="140" width="7" height="10" rx="1"/><rect class="body" x="33" y="141" width="10" height="8"/><rect class="pad" x="43" y="140" width="7" height="10" rx="1"/><text class="silk" x="26" y="164">R1</text>
+<rect class="pad" x="750" y="140" width="7" height="10" rx="1"/><rect class="body" x="757" y="141" width="10" height="8"/><rect class="pad" x="767" y="140" width="7" height="10" rx="1"/><text class="silk" x="750" y="164">R2</text>
+<rect class="chip" x="140" y="40" width="520" height="110" rx="8" fill="#0d1117" stroke="#3d4b5c" stroke-width="2"/>
+<circle cx="156" cy="56" r="4" fill="none" stroke="#3d4b5c" stroke-width="1.5"/>
+<text class="silk" x="648" y="138" text-anchor="end">U1</text>
+<text class="name" x="400" y="111" text-anchor="middle" textLength="460" lengthAdjust="spacingAndGlyphs">Yalın Mert Durmaz</text>
+<text class="title" x="112" y="218" textLength="560" lengthAdjust="spacingAndGlyphs"><tspan class="pr">›</tspan> EE engineer · secure software · IT operations</text>
+<rect class="cur" x="680" y="202" width="11" height="20"/>
+<text class="silk" x="16" y="248">İZMİR · TR</text>
+<text class="silk" x="784" y="248" text-anchor="end">TR · DE · EN</text>
+</g>
+<rect x="1" y="1" width="798" height="258" rx="12" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
