@@ -28,6 +28,7 @@ contact   via LinkedIn (link above)
 $ cat ~/now
 Building a security-first
 customer document portal
+MSc research: medical image analysis
 IT operations
 Internal tooling · automation
 ```
