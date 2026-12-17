@@ -18,24 +18,20 @@ MSc student · Süleyman Demirel University
 
 $ cat ~/.profile
 based-in  İzmir, Türkiye
-works     remote, for a Germany-based
-          occupational-safety
-          engineering group
+works     remote · international team
 speaks    Turkish · English
           German (learning)
 contact   via LinkedIn (link above)
 
 $ cat ~/now
-Building a security-first
-customer document portal
+Building secure internal software
 MSc research: medical image analysis
-IT operations
-Internal tooling · automation
+Automation · tooling
 ```
 
 ### Selected work
 
-- **Secure customer document portal** — Django/PostgreSQL, tenant isolation, audit log, independent review workflow *(private)*
+- **Secure document portal** — Django/PostgreSQL, tenant isolation, audit log, independent review workflow *(private)*
 - **[Offline OCR mobile app for Turkish retail receipts](https://www.kaggle.com/writeups/yalnmertdurmaz/offline-ocr-for-turkish-receipts-on-mobile)** — graduation project (Python, Tesseract, React Native) · write-up with DOI 10.34740/kaggle/w/130200
 
 ### How I build
